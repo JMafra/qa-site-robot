@@ -1,0 +1,9 @@
+PyYAML==6.0
+PyMySQL==1.1.0
+robotframework==6.1
+robotframework-pabot==2.18.0
+robotframework-databaselibrary==1.4.3
+robotframework-faker==5.0.0
+robotframework-pythonlibcore==4.3.0
+robotframework-browser==18.2.0
+robotframework-retryfailed==0.2.0
